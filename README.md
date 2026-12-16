@@ -219,3 +219,11 @@ wrangler deploy
 ## 📄 Licença
 
 Distribuído sob licença MIT. Consulte o arquivo `LICENSE` para mais detalhes.
+
+## Testes
+
+```bash
+npm test
+```
+
+Executa `scripts/build-assets.js` e depois `test.js` (ver `package.json`).
